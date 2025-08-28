@@ -13,7 +13,7 @@ describe("Password unit tests", () => {
         "Pass1234",
         "Pw1!",
         "Pass word@123",
-    ])("Must not create a weak Password", (value) => {
-        expect(Password.create(value)).rejects.toThrow(WeakPasswordError);
+    ])("Must not create a weak Password", async (value) => {
+        await expect(Password.create(value)).rejects.toThrow(WeakPasswordError);
     });
 });
