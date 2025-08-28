@@ -1,4 +1,4 @@
-import { Email, InvalidEmailError } from "../../src/patient/domain/email";
+import { Email, InvalidEmailError } from "../../../src/patient/domain/value_object/email";
 
 describe("Email unit tests", () => {
     test("Must create a valid Email", () => {

@@ -1,4 +1,7 @@
-import { Password, WeakPasswordError } from "../../src/patient/domain/password";
+import {
+    Password,
+    WeakPasswordError,
+} from "../../../src/patient/domain/value_object/password";
 
 describe("Password unit tests", () => {
     test("Must create a valid Password", async () => {

@@ -1,4 +1,4 @@
-import { Cpf, InvalidCpfError } from "../../src/patient/domain/cpf";
+import { Cpf, InvalidCpfError } from "../../../src/patient/domain/value_object/cpf";
 
 describe("Cpf unit tests", () => {
     test("Must create a valid Cpf", () => {
