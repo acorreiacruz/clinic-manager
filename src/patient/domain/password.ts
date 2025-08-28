@@ -8,7 +8,6 @@ class Password {
     private constructor(private _value: string) {}
 
     static async create(value: string): Promise<Password> {
-        console.log(`Value = ${value} | Test = ${Password.regex.test(value)}`);
         if (!Password.regex.test(value)) {
             throw new WeakPasswordError();
         }
