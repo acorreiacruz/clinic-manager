@@ -17,4 +17,10 @@ describe("Patient entity unit tests", () => {
     test("Must create a valid Patient", async () => {
         expect(patient).toBeInstanceOf(Patient);
     });
+
+    test("Must block a patient", async () => {
+        patient.activate();
+        patient.block();
+        expect(patient.status).toBe("blocked");
+    });
 });
