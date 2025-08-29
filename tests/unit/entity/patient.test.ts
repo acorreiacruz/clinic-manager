@@ -23,4 +23,11 @@ describe("Patient entity unit tests", () => {
         patient.block();
         expect(patient.status).toBe("blocked");
     });
+
+    test("Must not block a patient that is not active", async () => {
+        expect(() => patient.block()).toThrowError(
+            "Only active patients can be blocked"
+        );
+    });
+
 });
