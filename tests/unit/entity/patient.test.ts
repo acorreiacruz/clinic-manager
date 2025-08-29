@@ -42,4 +42,11 @@ describe("Patient entity unit tests", () => {
             "Only blocked patients can be unblocked"
         );
     });
+
+    test("Must deactivate a patient", async () => {
+        patient.activate();
+        patient.deactivate();
+        expect(patient.status).toBe("inactive");
+    });
+
 });
