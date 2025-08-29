@@ -49,6 +49,11 @@ class Patient {
         return this._cpf.value;
     }
 
+    activate() {
+        this._status = "active";
+    }
+
+
     static async create(
         fullName: string,
         birthdate: string,
