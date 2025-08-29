@@ -30,4 +30,10 @@ describe("Patient entity unit tests", () => {
         );
     });
 
+    test("Must unblock a patient", async () => {
+        patient.activate();
+        patient.block();
+        patient.unblock();
+        expect(patient.status).toBe("active");
+    });
 });
