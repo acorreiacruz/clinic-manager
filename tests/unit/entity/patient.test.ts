@@ -49,4 +49,9 @@ describe("Patient entity unit tests", () => {
         expect(patient.status).toBe("inactive");
     });
 
+    test("Must not deactivate a patient that is not inactive", async () => {
+        expect(() => patient.deactivate()).toThrowError(
+            "Only active patients can be deactivated"
+        );
+    });
 });
