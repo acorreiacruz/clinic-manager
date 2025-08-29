@@ -67,6 +67,13 @@ class Patient {
         this._status = "active";
     }
 
+    deactivate() {
+        if (this._status !== "active") {
+            throw new Error("Only active patients can be deactivated");
+        }
+        this._status = "inactive";
+    }
+
     static async create(
         fullName: string,
         birthdate: string,
