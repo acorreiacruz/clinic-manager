@@ -53,6 +53,13 @@ class Patient {
         this._status = "active";
     }
 
+    block() {
+        if (this._status !== "active") {
+            throw new Error("Only active patients can be blocked");
+         }
+        this._status = "blocked";
+    }
+
 
     static async create(
         fullName: string,
